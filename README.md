@@ -10,6 +10,6 @@ Player pool and saved matchups live in the browser's local storage on that devic
 
 ## Publish with GitHub Pages
 
-The standalone repository includes a GitHub Actions workflow that publishes the site on every push to `main`. In repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions** once. Subsequent pushes publish automatically.
+The standalone repository is published directly from the `main` branch root with GitHub Pages. Subsequent pushes to `main` publish automatically.
 
-The wheel is hosted from the repository root, with the workflow at `.github/workflows/senior-wheel-pages.yml`.
+The wheel is hosted from the repository root.
